@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Georgia, serif">
+<rect width="720" height="400" fill="#f6ecd7"/>
+<text x="40" y="46" font-size="24" fill="#33261a">ARA 643 — Assinatura Digital</text>
+<text x="40" y="74" font-size="15" fill="#7a6750">demo local: 3 assinaturas no livro · cadeia de hashes válida · não é ICP-Brasil</text>
+<text x="40" y="124" font-size="15" fill="#33261a">Marina Duarte</text>
+<rect x="250" y="108" width="253" height="22" rx="4" fill="#8e2f26"/>
+<text x="515" y="124" font-size="15" fill="#33261a">2</text>
+<text x="40" y="162" font-size="15" fill="#33261a">Rui Almeida</text>
+<rect x="250" y="146" width="126" height="22" rx="4" fill="#31572c"/>
+<text x="388" y="162" font-size="15" fill="#33261a">1</text>
+<text x="40" y="200" font-size="15" fill="#33261a">verificadas</text>
+<rect x="250" y="184" width="380" height="22" rx="4" fill="#31572c"/>
+<text x="642" y="200" font-size="15" fill="#33261a">3</text>
+<text x="40" y="238" font-size="15" fill="#33261a">adulteração detectada</text>
+<rect x="250" y="222" width="126" height="22" rx="4" fill="#b03a2e"/>
+<text x="388" y="238" font-size="15" fill="#33261a">1</text>
+<circle cx="612" cy="326" r="34" fill="#a93226"/>
+<circle cx="612" cy="326" r="25" fill="none" stroke="#7b241c" stroke-width="3"/>
+<text x="612" y="335" font-size="22" fill="#f6ecd7" text-anchor="middle">★</text>
+</svg>
